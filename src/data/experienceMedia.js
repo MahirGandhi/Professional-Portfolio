@@ -34,6 +34,11 @@ export const experienceMedia = {
   "Physical Ultrasonics, Microscopy, and Acoustics Lab, Michigan State University": {
     id: "puma", name: "Physical Ultrasonics, Microscopy, and Acoustics Lab", logo: `${logos}msu.png`, website: "https://www.egr.msu.edu/~csk/",
     program: "Advanced manufacturing & materials processing",
+    publication: {
+      topic: "ultrasonic treatment of 3D-printed PLA",
+      journal: "Journal of Materials Science",
+      href: "https://doi.org/10.1007/s10853-026-14129-1",
+    },
     photo: { src: `${root}puma-defect-scan.png`, aspectRatio: "617 / 255", alt: "Physical Ultrasonics, Microscopy, and Acoustics Lab ultrasonic scans comparing an intact and damaged silicon wafer", contain: true, source: "https://www.egr.msu.edu/~csk/page10.html", caption: "Public lab image · Ultrasonic detection of material defects" },
     paragraphs: [
       "I explored how ultrasound can reshape and repair materials, using controlled experiments and microscopy to connect processing choices with changes in copper, printed composites, and damaged polymers."
