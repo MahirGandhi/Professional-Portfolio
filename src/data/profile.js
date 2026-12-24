@@ -28,10 +28,10 @@ export const profile = {
       "My work sits at the intersection of mechanical design, manufacturing execution, quality systems, and physical validation. I’m focused on building manufacturable products through first-principles problem solving, with a long-term interest in scaling the physical infrastructure behind autonomous systems.",
   },
   quickStats: [
-    { value: "3+", label: "years of industry, research, and leadership" },
-    { value: "200+", label: "hours of precision machining and hands-on geometric dimensioning and tolerancing-focused fabrication" },
-    { value: "25+", label: "tooling moves, automation fixes, and production-quality actions across factory systems" },
-    { value: "30+", label: "components, tooling, fixtures, and jigs designed and validated" },
+    { value: "30+", label: "Parts, fixtures, and tools designed and validated" },
+    { value: "50+", label: "Tooling moves, automation fixes, and quality actions" },
+    { value: "200+", label: "Hours of precision machining and fabrication" },
+    { value: "3+", label: "Years across industry, research, and leadership" },
   ],
   interests: [
     "Product design",
