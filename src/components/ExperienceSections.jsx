@@ -131,8 +131,9 @@ export function ExperienceSections({ darkMode, industryExperience, sectionId = "
                     {(media.paragraphs || item.points).map((text) => <p key={text}>{text}</p>)}
                     {media.publication && (
                       <p>
-                        My work on {media.publication.topic} was published in the{" "}
-                        <a className="underline underline-offset-2" href={media.publication.href} target="_blank" rel="noreferrer">{media.publication.journal}</a>.
+                        <a className="underline underline-offset-2" href={media.publication.href} target="_blank" rel="noreferrer">
+                          My work on {media.publication.topic} was published in the {media.publication.journal}!
+                        </a>
                       </p>
                     )}
                   </div>
