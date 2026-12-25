@@ -34,7 +34,7 @@ export function ProjectDetailPage({ project, profile, onBack }) {
       <div className="project-reading">
         <nav className="project-reading-nav" aria-label="Project navigation">
           <button type="button" onClick={onBack}>← Back to projects</button>
-          <div><a href={profile.resumeUrl} target="_blank" rel="noreferrer">View résumé</a></div>
+          <div>{project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer">Open live simulator</a>}<a href={profile.resumeUrl} target="_blank" rel="noreferrer">View résumé</a></div>
         </nav>
         <section className={`project-reading-hero${!images.length ? " project-reading-hero--text" : ""}`}>
           {!!images.length && <figure className={images.length > 1 ? "project-reading-figure--multiple" : undefined}>{images.map((src, index) => <SmartImage key={src} src={src} alt={`${project.title} project visual${images.length > 1 ? ` ${index + 1}` : ""}`} className="project-reading-visual" loading="eager" contain />)}</figure>}

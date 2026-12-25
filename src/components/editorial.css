@@ -30,14 +30,17 @@
 .project-map-entry--1 { right: 0; top: 35px; }
 .project-map-entry--2 { left: 0; top: 255px; }
 .project-map-entry--3 { right: 0; top: 255px; }
-.project-map-entry--4 { width: 34%; left: 33%; top: 395px; text-align: center; }
+.project-map-entry--4, .project-map-entry--5 { width: 30%; top: 395px; text-align: center; }
+.project-map-entry--4 { left: 17%; }
+.project-map-entry--5 { right: 17%; }
 .project-map-link { position: relative; display: block; padding: .65rem 1rem; border-radius: .35rem; }
 .project-map-label { color: var(--muted); font-size: .75rem; }
 .project-map-link h3 { margin-top: .35rem; font-size: clamp(1.2rem, 2vw, 1.65rem); font-weight: 600; line-height: 1.15; letter-spacing: -.035em; }
 .project-map-invitation { display: flex; align-items: center; gap: .4rem; margin-top: .65rem; color: var(--accent); font-size: .75rem; }
+.project-map-entry--4 .project-map-invitation, .project-map-entry--5 .project-map-invitation { justify-content: center; }
 .project-map-terminal { position: absolute; width: 9px; height: 9px; border: 1px solid var(--accent); border-radius: 50%; background: var(--canvas); right: 0; top: 55px; }
 .project-map-entry--1 .project-map-terminal, .project-map-entry--3 .project-map-terminal { right: auto; left: 0; }
-.project-map-entry--4 .project-map-terminal { right: calc(50% - 4px); top: -5px; }
+.project-map-entry--4 .project-map-terminal, .project-map-entry--5 .project-map-terminal { right: calc(50% - 4px); top: -5px; }
 .project-map-entry.is-active .project-map-terminal { background: var(--accent); box-shadow: 0 0 0 4px var(--tint); }
 .project-map-entry.is-active h3, .project-map-link:hover h3 { color: var(--accent); }
 .project-map-preview { position: absolute; left: 33%; width: 34%; top: 90px; min-height: 260px; padding: 1.35rem 1.5rem; background: var(--tint); border-radius: .7rem; }
@@ -54,7 +57,8 @@
  .project-map { height: auto; }
  .project-connections, .project-map-preview, .project-map-hint, .project-map-terminal { display: none; }
  .project-map-links { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .5rem 2rem; }
- .project-map-entry, .project-map-entry--4 { position: static; width: auto; text-align: left; }
+ .project-map-entry { position: static; width: auto; text-align: left; }
+ .project-map-entry--4 .project-map-invitation, .project-map-entry--5 .project-map-invitation { justify-content: flex-start; }
  .project-map-link { border-left: 2px solid var(--line); padding: .8rem 1rem; }
  .project-map-entry.is-active .project-map-link { border-color: var(--accent); }
  .project-map-mobile-summary { display: block; color: var(--muted); font-size: .8rem; line-height: 1.6; margin-top: .5rem; }

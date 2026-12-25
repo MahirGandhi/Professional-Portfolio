@@ -3,7 +3,7 @@ import { ProjectCard } from "./ProjectCard";
 import { projectPreviews } from "../data/projectPreviews";
 import "./editorial.css";
 
-const paths = ["M330 175H305L250 95H240", "M670 175H695L750 95H760", "M330 285H290L245 315H240", "M670 285H710L755 315H760", "M500 350V395"];
+const paths = ["M330 175H305L250 95H240", "M670 175H695L750 95H760", "M330 285H290L245 315H240", "M670 285H710L755 315H760", "M410 350V366L320 386V395", "M590 350V366L680 386V395"];
 
 export function WorkSection({ projects, onOpenProject, sectionId = "work" }) {
   const [activeSlug, setActiveSlug] = useState(projects[0]?.slug);

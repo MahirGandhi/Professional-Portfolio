@@ -30,4 +30,10 @@ export const projectPreviews = {
     invitation: "Open the computer-aided design gallery",
     outcome: "15+ studies in geometry, manufacturing, and motion.",
   },
+  "x500-drone-assembly-line": {
+    label: "Manufacturing simulation", title: "X500 drone assembly line",
+    summary: "A five-station drone assembly line with a fixture-loading comparison and a 3D production replay.",
+    invitation: "Explore the simulation",
+    outcome: "94 to 105 accepted assemblies per modeled shift.",
+  },
 };
