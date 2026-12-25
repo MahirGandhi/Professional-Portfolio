@@ -30,7 +30,6 @@ export function WorkSection({ projects, onOpenProject, sectionId = "work" }) {
           <div className="project-preview-content" key={active.slug}>
             <h3>{preview.title || active.title}</h3>
             <p className="project-preview-summary">{preview.summary || active.summary}</p>
-            <p className="project-preview-outcome">{preview.outcome || active.metric}</p>
             <a href={`#project/${active.slug}`} onClick={open} className="project-preview-open" aria-label={`Open ${active.title} case study`}>Open project <svg className="project-map-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
           </div>
         </div>

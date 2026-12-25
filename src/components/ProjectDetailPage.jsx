@@ -37,12 +37,11 @@ export function ProjectDetailPage({ project, profile, onBack }) {
           <div>{project.demoUrl && <a href={project.demoUrl} target="_blank" rel="noreferrer">Open live simulator</a>}<a href={profile.resumeUrl} target="_blank" rel="noreferrer">View résumé</a></div>
         </nav>
         <section className={`project-reading-hero${!images.length ? " project-reading-hero--text" : ""}`}>
-          {!!images.length && <figure className={images.length > 1 ? "project-reading-figure--multiple" : undefined}>{images.map((src, index) => <SmartImage key={src} src={src} alt={`${project.title} project visual${images.length > 1 ? ` ${index + 1}` : ""}`} className="project-reading-visual" loading="eager" contain />)}</figure>}
-          <div><p className="editorial-eyebrow">{project.category}</p><h1 ref={titleRef} tabIndex={-1}>{project.title}</h1><p className="project-reading-summary">{project.summary}</p><p className="project-reading-metric">{project.metric}</p><p className="project-reading-tools">{project.skills.join(" · ")}</p></div>
+          {!!images.length && <figure className={images.length > 1 ? "project-reading-figure--multiple" : undefined}>{images.map((src, index) => <SmartImage key={src} src={src} alt={project.imageAlt || `${project.title} project visual${images.length > 1 ? ` ${index + 1}` : ""}`} className="project-reading-visual" loading="eager" contain />)}</figure>}
+          <div><p className="editorial-eyebrow">{project.category}</p><h1 ref={titleRef} tabIndex={-1}>{project.title}</h1><p className="project-reading-summary">{project.summary}</p></div>
         </section>
-        {project.sections && <section className="project-reading-sections" aria-label="Project story">{project.sections.map(section => <article key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></article>)}</section>}
-        {!!project.details?.length && <section className="project-reading-section"><h2>My contribution</h2><ul>{project.details.map(detail => <li key={detail}>{detail}</li>)}</ul></section>}
-        {project.components && <section className="project-reading-section"><h2>Project breakdown</h2><ul>{project.components.map(component => <li key={component}>{component}</li>)}</ul></section>}
+        {project.sections && <section className="project-reading-sections project-reading-sections--case-study" aria-label="Project story">{project.sections.map(section => <article key={section.heading}><h2>{section.heading}</h2><p>{section.body}</p></article>)}</section>}
+        {project.components && <details className="project-reading-section"><summary>Technical details</summary><ul>{project.components.map(component => <li key={component}>{component}</li>)}</ul></details>}
         {project.gallery && <section className="project-reading-gallery"><h2>Full CAD gallery</h2><div>{project.gallery.map(item => <figure key={item.title}>
           <button type="button" className="project-gallery-image" aria-label={`Enlarge ${item.title}`} onClick={event => openImage(item, event)}><SmartImage src={item.image} alt={item.title} contain /><span aria-hidden="true">Enlarge</span></button>
           <figcaption><h3>{item.title}</h3>{item.caption && <p>{item.caption}</p>}</figcaption>

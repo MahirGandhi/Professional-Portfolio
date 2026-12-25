@@ -13,7 +13,6 @@ export function ProjectCard({ project, position, active, onPreview, onOpen }) {
         <span className="project-map-label">{preview.label || project.category}</span>
         <h3>{preview.title || project.title}</h3>
         <p className="project-map-mobile-summary">{preview.summary || project.summary}</p>
-        <p className="project-map-mobile-outcome">{preview.outcome || project.metric}</p>
         <span className="project-map-invitation">{preview.invitation || "Explore the project"}<svg className="project-map-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></span>
         <span className="project-map-terminal" aria-hidden="true" />
       </a>
